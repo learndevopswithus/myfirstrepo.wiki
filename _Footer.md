@@ -1,1 +1,1 @@
-Footer for my document
+End of my document
